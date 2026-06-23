@@ -1,0 +1,16 @@
+nmap -sn
+
+nmap -sS
+
+nmap -sV -O
+
+
+recon-ng
+
+marketplace install recon/domains-hosts/hackertarget
+
+modules load recon/domains-hosts/hackertarget
+
+options set SOURCE google.com
+
+run
