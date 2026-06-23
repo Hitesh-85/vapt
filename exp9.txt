@@ -1,0 +1,22 @@
+sudo apt update
+
+sudo apt install nodejs git npm -y
+
+version check
+
+git clone juice-shope
+
+cd juice-shop
+
+npm install
+
+npm start
+
+open local host 
+
+sudo apt install zaproxy -y
+
+zaproxy
+
+127.0.0.1 8080
+

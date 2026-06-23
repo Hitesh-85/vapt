@@ -1,0 +1,6 @@
+sudo apt install gvm -y
+
+sudo gvm-setup
+
+sudo gvm-start
+

@@ -1,0 +1,21 @@
+sudo apt update
+
+sudo apt install nodejs npm git -y
+
+node -v
+git -v
+npm -v
+
+git clone juiceshop
+
+cd juice-shop
+
+npm install
+
+npm start
+
+search http://127.0.0.1:3000/
+
+<script> alert("XSS")</script>
+
+<img src=x onerror=alert("XSS")>
